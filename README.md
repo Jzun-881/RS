@@ -1,2 +1,0 @@
-# RS
-Room expenses splitter
